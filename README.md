@@ -1,5 +1,24 @@
 # 💫 About Me:
-### `whoami` → **LBL215exe** *(he/him)*<br><br>> *Just building cool things for the web, one line at a time.*<br><br>- ✦ **Working on** - **[lbl215.dpdns.org](https://dpdns.org)**, my personal corner of the internet<br>- ✦ **Core Stack** - **HTML**, **CSS**, and **Python**<br>- ✦ **Reach me** - **admin@lbl215.dpdns.org**<br>- ✦ **Fun fact** - *Python wasn't named after the snake: creator Guido van Rossum named it after the comedy group Monty Python, not a reptile.*<br>
+### whoami → **LBL215exe** *(he/him)*
+
+
+
+ > <br> *Just building cool things for the web, one line at a time.*<br>
+ ㅤㅤㅤㅤ
+
+
+
+
+
+
+- ✦ **Working on** - **[lbl215.dpdns.org](https://lbl215.dpdns.org)**, my personal part of the internet
+
+- ✦ **Core Stack** - **HTML**, **CSS**, and **Python**
+
+- ✦ **Reach me** - **admin@lbl215.dpdns.org**
+
+- ✦ **Fun fact** - *Python wasn't named after the snake: creator Guido van Rossum named it after the comedy group Monty Python, not a reptile.*<br>
+
 
 
 ## 🌐 Socials:
@@ -13,4 +32,4 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=LBL215exe&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=LBL215exe&theme=transparent&no-frame=false&no-bg=false&margin-w=4)
+![](https://trophy.ryglcloud.net/?username=LBL215exe&theme=tokyonight)
